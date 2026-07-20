@@ -3,3 +3,4 @@ export function formatGreeting(name: string): string {
 }
 
 export const manualRefreshMarker = "self-hosted"
+export const pinnedRevisionMarker = "pr-22799"
